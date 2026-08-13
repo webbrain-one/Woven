@@ -1,4 +1,5 @@
 
+
 # 📚 Woven Book Recommender System 🧶  
 ![image](https://user-images.githubusercontent.com/104616632/226476587-fff5bcb8-98f5-453c-9098-cb36b3c8f735.png)
 Woven is a collaborative book recommendation system that helps users find books based on their reading preferences. The system uses a collaborative filtering approach to recommend books to users by comparing their preferences with other users who have similar interests.   
@@ -23,7 +24,7 @@ To run this project on your local machine, you need to have Python 3.8 or higher
 |-|-|-|
 |1|pandas|pip install pandas|
 |2|numpy|pip install numpy|
-|3|sklearn|pip install scikt_learn|
+|3|sklearn|pip install scikit-learn|
 |4|matplotlib|pip install matplotlib|
 |5|seaborn|pip install seaborn|
 |6|scipy|pip install scipy|
